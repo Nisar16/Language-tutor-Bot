@@ -1,0 +1,105 @@
+{
+  "aspect_ratio": "9:16",
+  "style": "whiteboard",
+  "shots": [
+    {
+      "shot_id": 1,
+      "kind": "teach",
+      "camera": "card",
+      "description": "Vertical 9:16 whiteboard frame with large handwriting. Split page. Left is German, right is Italian. German appears first, then Italian.",
+      "speaker": "teacher",
+      "line_indexes": [
+        1
+      ],
+      "on_screen_text": "Mettere su\netwas aufstellen",
+      "answer_text": "",
+      "duration_sec": 3.8,
+      "spoken": "Mettere su",
+      "example": "",
+      "beats": [
+        {
+          "at_sec": 0.4,
+          "voice": "etwas aufstellen",
+          "learner": "etwas aufstellen",
+          "target": "",
+          "kind": "meaning"
+        },
+        {
+          "at_sec": 2.2,
+          "voice": "Mettere su",
+          "learner": "",
+          "target": "Mettere su",
+          "kind": "focus"
+        }
+      ]
+    },
+    {
+      "shot_id": 2,
+      "kind": "teach",
+      "camera": "card",
+      "description": "Vertical 9:16 whiteboard frame with large handwriting. Split page. Left is German, right is Italian. German appears first, then Italian.",
+      "speaker": "teacher",
+      "line_indexes": [
+        2
+      ],
+      "on_screen_text": "Mettere giù\netwas hinstellen",
+      "answer_text": "",
+      "duration_sec": 3.8,
+      "spoken": "Mettere giù",
+      "example": "",
+      "beats": [
+        {
+          "at_sec": 0.4,
+          "voice": "etwas hinstellen",
+          "learner": "etwas hinstellen",
+          "target": "",
+          "kind": "meaning"
+        },
+        {
+          "at_sec": 2.2,
+          "voice": "Mettere giù",
+          "learner": "",
+          "target": "Mettere giù",
+          "kind": "focus"
+        }
+      ]
+    },
+    {
+      "shot_id": 3,
+      "kind": "teach",
+      "camera": "card",
+      "description": "Vertical 9:16 whiteboard frame with large handwriting. Split page. Left is German, right is Italian. German appears first, then Italian.",
+      "speaker": "teacher",
+      "line_indexes": [
+        3
+      ],
+      "on_screen_text": "Mettere via\netwas wegräumen",
+      "answer_text": "",
+      "duration_sec": 3.8,
+      "spoken": "Mettere via",
+      "example": "",
+      "beats": [
+        {
+          "at_sec": 0.4,
+          "voice": "etwas wegräumen",
+          "learner": "etwas wegräumen",
+          "target": "",
+          "kind": "meaning"
+        },
+        {
+          "at_sec": 2.2,
+          "voice": "Mettere via",
+          "learner": "",
+          "target": "Mettere via",
+          "kind": "focus"
+        }
+      ]
+    }
+  ],
+  "stage": "storyboard",
+  "topic": "Mettere",
+  "mode": "lives",
+  "notes": [
+    "The expressions keep their own card, so the director is not called."
+  ]
+}

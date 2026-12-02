@@ -1,0 +1,18 @@
+{
+  "teacher": {
+    "name": "Marco",
+    "role": "teacher",
+    "file": "teacher.png",
+    "look": "The shopkeeper. Short dark hair, white shirt, charcoal waistcoat, charcoal trousers. Flat 2D cartoon. He is reused in every lesson."
+  },
+  "learner": {
+    "name": "Alex",
+    "role": "learner",
+    "file": "learner.png",
+    "look": "The customer. Light skin, short brown hair, grey sweater, jeans, white sneakers. Flat 2D cartoon. He is reused in every lesson."
+  },
+  "room": {
+    "file": "room_shop.png",
+    "look": "A flat cartoon clothing shop with jackets on a rack, used when the lesson is about clothes. The cafe room stays for other lessons. No people and no writing."
+  }
+}

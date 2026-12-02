@@ -1,0 +1,44 @@
+{
+  "stage": "voice",
+  "topic": "Mettere",
+  "provider": "edge-tts",
+  "clips": [
+    {
+      "shot_id": 1,
+      "beat": 0,
+      "speaker": "teacher",
+      "language": "it",
+      "voice": "it-IT-ElsaNeural",
+      "text": "Mettere.",
+      "path": "C:\\Language_bot\\06_voice\\shot-01-beat-00.mp3"
+    },
+    {
+      "shot_id": 2,
+      "beat": 1,
+      "speaker": "teacher",
+      "language": "it",
+      "voice": "it-IT-ElsaNeural",
+      "text": "Mettere su.",
+      "path": "C:\\Language_bot\\06_voice\\shot-02-beat-01.mp3"
+    },
+    {
+      "shot_id": 3,
+      "beat": 2,
+      "speaker": "teacher",
+      "language": "it",
+      "voice": "it-IT-ElsaNeural",
+      "text": "Mettere giù.",
+      "path": "C:\\Language_bot\\06_voice\\shot-03-beat-02.mp3"
+    },
+    {
+      "shot_id": 4,
+      "beat": 3,
+      "speaker": "teacher",
+      "language": "it",
+      "voice": "it-IT-ElsaNeural",
+      "text": "Mettere via.",
+      "path": "C:\\Language_bot\\06_voice\\shot-04-beat-03.mp3"
+    }
+  ],
+  "notes": []
+}

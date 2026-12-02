@@ -1,0 +1,18 @@
+{
+  "teacher": {
+    "name": "Marco",
+    "role": "teacher",
+    "file": "teacher.png",
+    "look": "The shopkeeper, as a solid 3D character. Short dark hair, white shirt, charcoal waistcoat, charcoal trousers."
+  },
+  "learner": {
+    "name": "Alex",
+    "role": "learner",
+    "file": "learner.png",
+    "look": "The customer, as a solid 3D character. Light skin, short brown hair, grey sweater, jeans."
+  },
+  "room": {
+    "file": "room_shop.png",
+    "look": "A solid 3D clothing shop with jackets on racks, used when the lesson is about clothes. The cafe room stays for other lessons. No people and no writing."
+  }
+}

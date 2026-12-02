@@ -1,0 +1,100 @@
+{
+  "stage": "frames",
+  "topic": "Mettere",
+  "style": "whiteboard",
+  "width": 1080,
+  "height": 1920,
+  "frames": [
+    {
+      "shot_id": 1,
+      "beat": 0,
+      "kind": "lives",
+      "at_sec": 0.2,
+      "duration_sec": 1.6,
+      "voice": "Mettere.",
+      "language": "it",
+      "path": "C:\\Language_bot\\05_frames\\lives-word-00.png",
+      "gesture": true,
+      "speaker_gender": "female",
+      "place": ""
+    },
+    {
+      "shot_id": 1,
+      "beat": 0,
+      "kind": "lives",
+      "at_sec": 0.2,
+      "duration_sec": 1.6,
+      "voice": "",
+      "language": "it",
+      "path": "C:\\Language_bot\\05_frames\\lives-word-01.png",
+      "gesture": true,
+      "speaker_gender": "female",
+      "place": ""
+    },
+    {
+      "shot_id": 1,
+      "beat": 0,
+      "kind": "lives",
+      "at_sec": 0.2,
+      "duration_sec": 1.6,
+      "voice": "",
+      "language": "it",
+      "path": "C:\\Language_bot\\05_frames\\lives-word-02.png",
+      "gesture": true,
+      "speaker_gender": "female",
+      "place": ""
+    },
+    {
+      "shot_id": 1,
+      "beat": 0,
+      "kind": "lives",
+      "at_sec": 0.2,
+      "duration_sec": 1.6,
+      "voice": "",
+      "language": "it",
+      "path": "C:\\Language_bot\\05_frames\\lives-word-03.png",
+      "gesture": true,
+      "speaker_gender": "female",
+      "place": ""
+    },
+    {
+      "shot_id": 2,
+      "beat": 1,
+      "kind": "lives",
+      "at_sec": 0.3,
+      "duration_sec": 2.5,
+      "voice": "Mettere su.",
+      "language": "it",
+      "path": "C:\\Language_bot\\05_frames\\lives-00.png",
+      "gesture": false,
+      "speaker_gender": "female",
+      "place": "photo"
+    },
+    {
+      "shot_id": 3,
+      "beat": 2,
+      "kind": "lives",
+      "at_sec": 0.3,
+      "duration_sec": 2.5,
+      "voice": "Mettere giù.",
+      "language": "it",
+      "path": "C:\\Language_bot\\05_frames\\lives-01.png",
+      "gesture": false,
+      "speaker_gender": "female",
+      "place": "talk"
+    },
+    {
+      "shot_id": 4,
+      "beat": 3,
+      "kind": "lives",
+      "at_sec": 0.3,
+      "duration_sec": 2.5,
+      "voice": "Mettere via.",
+      "language": "it",
+      "path": "C:\\Language_bot\\05_frames\\lives-02.png",
+      "gesture": false,
+      "speaker_gender": "female",
+      "place": "talk"
+    }
+  ]
+}

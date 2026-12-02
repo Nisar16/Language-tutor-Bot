@@ -1,0 +1,88 @@
+{
+  "topic": "Mettere",
+  "learner_language": "de",
+  "target_language": "it",
+  "level": "A1",
+  "style": "whiteboard",
+  "mode": "lives",
+  "aspect_ratio": "9:16",
+  "grammar_focus": "Mettere || zu stellen",
+  "setting": "alltägliche Ausdrücke",
+  "gloss_language": "de",
+  "provider": "llm:meta-llama/llama-3.3-70b-instruct",
+  "characters": [
+    {
+      "id": "teacher",
+      "name": "Lorenzo",
+      "role": "Lehrer",
+      "description": "Ein ruhiger Tutor an einem Schreibtisch mit einem Notizbuch.",
+      "voice": "teacher_warm"
+    },
+    {
+      "id": "teacher",
+      "name": "Teacher",
+      "role": "teacher",
+      "description": "A calm tutor.",
+      "voice": "teacher_warm"
+    }
+  ],
+  "vocabulary": [
+    {
+      "target": "Mettere",
+      "learner": "zu stellen"
+    },
+    {
+      "target": "su",
+      "learner": "auf"
+    },
+    {
+      "target": "giù",
+      "learner": "herunter"
+    }
+  ],
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "teacher",
+      "target": "Mettere su",
+      "learner": "etwas aufstellen",
+      "learning_point": "ein Foto",
+      "duration_sec": 2.5,
+      "say_in": "target",
+      "example": ""
+    },
+    {
+      "index": 2,
+      "speaker": "teacher",
+      "target": "Mettere giù",
+      "learner": "etwas hinstellen",
+      "learning_point": "ein Getränk",
+      "duration_sec": 2.5,
+      "say_in": "target",
+      "example": ""
+    },
+    {
+      "index": 3,
+      "speaker": "teacher",
+      "target": "Mettere via",
+      "learner": "etwas wegräumen",
+      "learning_point": "ein Spielzeug",
+      "duration_sec": 2.5,
+      "say_in": "target",
+      "example": ""
+    }
+  ],
+  "recap": [
+    "Mettere bedeutet zu stellen",
+    "Mettere wird im Alltag verwendet",
+    "Mettere hat verschiedene Bedeutungen"
+  ],
+  "quiz": [],
+  "stage": "conversation",
+  "notes": [
+    "deepseek-ai/deepseek-v4.1-flash at integrate.api.nvidia.com (NVIDIA_API_KEY): 410 {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer",
+    "openai/gpt-oss-20b at integrate.api.nvidia.com (NVIDIA_API_KEY): 410 {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18T08:00:00Z and is no longer available.\"}",
+    "openai/gpt-oss-20b at integrate.api.nvidia.com (NVIDIA_GPT_OSS_20B_API_KEY): 410 {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18T08:00:00Z and is no longer available.\"}",
+    "Using meta-llama/llama-3.3-70b-instruct at openrouter.ai (OPENROUTER_API_KEY)."
+  ]
+}

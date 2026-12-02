@@ -1,0 +1,39 @@
+{
+  "stage": "video",
+  "topic": "Mettere",
+  "path": "C:\\Language_bot\\07_video\\lesson.mp4",
+  "width": 1080,
+  "height": 1920,
+  "seconds": 9.88,
+  "shots": [
+    {
+      "shot_id": 1,
+      "beat": 0,
+      "seconds": 2.47,
+      "voice": "Mettere.",
+      "speaker": "teacher"
+    },
+    {
+      "shot_id": 2,
+      "beat": 1,
+      "seconds": 2.47,
+      "voice": "Mettere su.",
+      "speaker": "teacher"
+    },
+    {
+      "shot_id": 3,
+      "beat": 2,
+      "seconds": 2.47,
+      "voice": "Mettere giù.",
+      "speaker": "teacher"
+    },
+    {
+      "shot_id": 4,
+      "beat": 3,
+      "seconds": 2.47,
+      "voice": "Mettere via.",
+      "speaker": "teacher"
+    }
+  ],
+  "notes": []
+}

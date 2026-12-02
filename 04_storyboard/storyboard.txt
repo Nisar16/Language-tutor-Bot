@@ -1,0 +1,33 @@
+Mettere
+9:16 · whiteboard · lives
+Grammar: Mettere || zu stellen
+
+Page: left German · right Italian
+Each line appears when the voice says it.
+
+1. teach · card · 3.8s · teacher · line 1
+   0.4s · meaning
+      Voice: etwas aufstellen
+      Left: etwas aufstellen
+   2.2s · focus
+      Voice: Mettere su
+      Right: Mettere su
+   Frame: Vertical 9:16 whiteboard frame with large handwriting. Split page. Left is German, right is Italian. German appears first, then Italian.
+
+2. teach · card · 3.8s · teacher · line 2
+   0.4s · meaning
+      Voice: etwas hinstellen
+      Left: etwas hinstellen
+   2.2s · focus
+      Voice: Mettere giù
+      Right: Mettere giù
+   Frame: Vertical 9:16 whiteboard frame with large handwriting. Split page. Left is German, right is Italian. German appears first, then Italian.
+
+3. teach · card · 3.8s · teacher · line 3
+   0.4s · meaning
+      Voice: etwas wegräumen
+      Left: etwas wegräumen
+   2.2s · focus
+      Voice: Mettere via
+      Right: Mettere via
+   Frame: Vertical 9:16 whiteboard frame with large handwriting. Split page. Left is German, right is Italian. German appears first, then Italian.

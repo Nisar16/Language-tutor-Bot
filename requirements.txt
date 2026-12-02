@@ -1,0 +1,6 @@
+# The lesson and storyboard use the Python standard library.
+# Drawing the frames needs Pillow.
+Pillow>=10
+# Speaking the lines uses Microsoft neural voices. No API key is required.
+edge-tts>=7.3.1
+# The video is joined with ffmpeg, installed separately from Python.

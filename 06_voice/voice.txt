@@ -1,0 +1,13 @@
+Mettere
+
+Shot 1: teacher (it, it-IT-ElsaNeural)
+  Mettere.
+
+Shot 2: teacher (it, it-IT-ElsaNeural)
+  Mettere su.
+
+Shot 3: teacher (it, it-IT-ElsaNeural)
+  Mettere giù.
+
+Shot 4: teacher (it, it-IT-ElsaNeural)
+  Mettere via.

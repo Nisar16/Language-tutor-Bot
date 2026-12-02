@@ -1,0 +1,28 @@
+Mettere
+1080x1920 · whiteboard
+Frames: 7
+
+Shot 1 beat 0 · lives · 1.6s
+  Voice: Mettere.
+  lives-word-00.png
+
+Shot 1 beat 0 · lives · 1.6s
+  lives-word-01.png
+
+Shot 1 beat 0 · lives · 1.6s
+  lives-word-02.png
+
+Shot 1 beat 0 · lives · 1.6s
+  lives-word-03.png
+
+Shot 2 beat 1 · lives · 2.5s
+  Voice: Mettere su.
+  lives-00.png
+
+Shot 3 beat 2 · lives · 2.5s
+  Voice: Mettere giù.
+  lives-01.png
+
+Shot 4 beat 3 · lives · 2.5s
+  Voice: Mettere via.
+  lives-02.png

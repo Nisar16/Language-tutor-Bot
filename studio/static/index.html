@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>language tutor bot</title>
+  <link rel="stylesheet" href="/static/styles.css?v=2">
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" type="button" data-go="home">
+      <span class="mark">Aa</span>
+      <span>
+        <strong>language tutor bot</strong>
+      </span>
+    </button>
+    <nav class="nav">
+      <button type="button" data-go="home">Home</button>
+      <button type="button" data-go="lesson">New lesson</button>
+      <button type="button" data-go="video">Your video</button>
+      <button type="button" data-go="youtube">YouTube</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="view" data-view="home">
+      <p class="eyebrow">Start here</p>
+      <h1>Make a language lesson, then put it on YouTube.</h1>
+      <p class="lede">You do not need to open any files. Tell the bot what to teach. It writes the lesson, draws the pictures, records the voice, and builds the video.</p>
+      <div class="doors">
+        <button class="door" type="button" data-go="lesson">
+          <span class="door-num">1</span>
+          <strong>Make a tutorial</strong>
+          <span>Choose the language, the topic, and how the video should look.</span>
+        </button>
+        <button class="door" type="button" data-go="video">
+          <span class="door-num">2</span>
+          <strong>Watch and practice</strong>
+          <span>See the pictures, read the script, and play the latest lesson.</span>
+        </button>
+        <button class="door" type="button" data-go="youtube">
+          <span class="door-num">3</span>
+          <strong>Upload on YouTube</strong>
+          <span>Connect your channel once, then upload the finished video.</span>
+        </button>
+      </div>
+      <article class="card home-status" id="home-status"></article>
+    </section>
+
+    <section class="view hidden" data-view="lesson">
+      <form id="lesson">
+        <ol class="steps" id="step-nav">
+          <li><button type="button" data-step-jump="0">Language</button></li>
+          <li><button type="button" data-step-jump="1">Topic</button></li>
+          <li><button type="button" data-step-jump="2">Lesson type</button></li>
+          <li><button type="button" data-step-jump="3">Look and sound</button></li>
+          <li><button type="button" data-step-jump="4">Create</button></li>
+        </ol>
+
+        <div data-step="0" class="card step">
+          <p class="eyebrow">Step 1 of 5</p>
+          <h2>Who is this lesson for?</h2>
+          <p class="hint">Pick how far along the student is, then the two languages.</p>
+          <div class="picks" id="level-picks"></div>
+          <div class="grid">
+            <label class="field">native language
+              <select id="learner_language"></select>
+            </label>
+            <label class="field">target language
+              <select id="target_language"></select>
+            </label>
+          </div>
+          <select id="level" class="hidden"></select>
+        </div>
+
+        <div data-step="1" class="card step hidden">
+          <p class="eyebrow">Step 2 of 5</p>
+          <h2>What should this video teach?</h2>
+          <p class="hint">One topic makes one lesson. Add another topic if the same video should teach them one after another.</p>
+          <div class="topics" id="topics"></div>
+          <button class="ghost" type="button" id="add-topic">Add another topic</button>
+          <label class="field">Already have the words? Paste them here. Leave this empty if the topic is enough.
+            <textarea id="source_text" placeholder="I want a coffee.&#10;Anything else?&#10;A croissant, please."></textarea>
+          </label>
+          <label class="checkline"><input id="outside_source" type="checkbox"> The bot may add a little more than what I pasted</label>
+        </div>
+
+        <div data-step="2" class="card step hidden">
+          <p class="eyebrow">Step 3 of 5</p>
+          <h2>What kind of lesson is it?</h2>
+          <p class="hint">Tap every part you want. A phone video should use one part. A normal YouTube video can use several, in the order you tap them.</p>
+          <div class="picks" id="modes"></div>
+          <div id="quiz-box" class="hidden">
+            <h3>What kind of quiz?</h3>
+            <div class="picks" id="quizzes"></div>
+            <label class="field">How should vocabulary cards look?
+              <select id="quiz_style"></select>
+            </label>
+          </div>
+          <div id="compare-box" class="hidden">
+            <h3>What are we comparing?</h3>
+            <div class="picks" id="compare"></div>
+          </div>
+          <h3>Where will people watch it?</h3>
+          <div class="picks two" id="format-picks"></div>
+          <select id="format" class="hidden"></select>
+          <label class="field">How long should the speaking be?
+            <input id="line_count" type="range" min="4" max="20" step="1">
+            <span id="length-label" class="hint"></span>
+          </label>
+        </div>
+
+        <div data-step="3" class="card step hidden">
+          <p class="eyebrow">Step 4 of 5</p>
+          <h2>How should it look and sound?</h2>
+          <h3>Voice</h3>
+          <div class="picks two" id="voice-picks"></div>
+          <select id="voice" class="hidden"></select>
+          <h3>Pictures</h3>
+          <div class="picks" id="style-picks"></div>
+          <select id="style" class="hidden"></select>
+          <div class="grid">
+            <label class="field">Name of this lesson series
+              <input id="header" type="text" placeholder="Learn Italian in 20 days">
+            </label>
+            <label class="field">Big title on the video, if you want one
+              <input id="headline" type="text" placeholder="Optional">
+            </label>
+            <label class="field">Student's name in the story
+              <input id="learner_name" type="text">
+            </label>
+            <label class="field">The other person's name
+              <input id="local_name" type="text" placeholder="Optional">
+            </label>
+          </div>
+          <details class="more">
+            <summary>More choices</summary>
+            <div class="grid">
+              <label class="field">Which show is this for?
+                <select id="channel"></select>
+              </label>
+              <label class="field">How should the lesson be written?
+                <select id="provider"></select>
+              </label>
+              <label class="field">How far should the bot go?
+                <select id="stop_after"></select>
+              </label>
+            </div>
+            <div class="checks">
+              <label><input id="include_examples" type="checkbox"> Show example sentences</label>
+              <label><input id="include_quiz" type="checkbox"> Add a short quiz at the end</label>
+              <label><input id="include_labels" type="checkbox"> Show word labels on screen</label>
+              <label><input id="show_hand" type="checkbox"> Show a pointing hand</label>
+              <label><input id="show_stick" type="checkbox"> Show a pointer stick</label>
+              <label><input id="reset" type="checkbox"> Start this lesson from scratch</label>
+            </div>
+            <label class="field">Anything else the bot should know
+              <textarea id="extra_instructions" placeholder="Keep it in a cafe. Stay polite. Do not use slang."></textarea>
+            </label>
+          </details>
+        </div>
+
+        <div data-step="4" class="card step hidden">
+          <p class="eyebrow">Step 5 of 5</p>
+          <h2>Ready to make it?</h2>
+          <div class="summary" id="summary"></div>
+          <label class="checkline"><input id="upload_after" type="checkbox"> Also upload it to YouTube when the video is ready</label>
+          <p class="hint">Uploading only works after the channel is connected on the YouTube page. New uploads stay hidden unless you change that there.</p>
+          <div class="actions">
+            <button class="primary" type="submit" id="generate">Make the lesson</button>
+            <button class="ghost" type="button" id="save">Save and finish later</button>
+          </div>
+          <p class="hint" id="form-note"></p>
+        </div>
+
+        <div class="wizard-nav">
+          <button class="ghost" type="button" id="back">Back</button>
+          <button class="primary" type="button" id="next">Continue</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="view hidden" data-view="video">
+      <p class="eyebrow">Your video</p>
+      <div class="section-title">
+        <h1>The latest lesson</h1>
+        <span class="status-pill" id="job-pill">Waiting</span>
+      </div>
+      <p class="hint" id="preview-meta">Pictures and the video show up here after you make a lesson.</p>
+      <div class="rail" id="rail">
+        <span>Writing</span><span>Pictures</span><span>Voice</span><span>Video</span>
+      </div>
+      <article class="card">
+        <video id="player" class="hidden" controls playsinline></video>
+        <p class="empty" id="video-empty">No video yet. Make a lesson first.</p>
+        <div class="frames hidden" id="frames"></div>
+      </article>
+      <article class="card">
+        <h2>What the bot is doing</h2>
+        <div class="log" id="log">Nothing is running.</div>
+        <p class="banner bad hidden" id="job-error"></p>
+        <p class="banner hidden" id="upload-link"></p>
+      </article>
+      <article class="card">
+        <h2>The script</h2>
+        <pre class="script" id="script">No script yet.</pre>
+      </article>
+    </section>
+
+    <section class="view hidden" data-view="youtube">
+      <p class="eyebrow">YouTube</p>
+      <h1>Send the lesson to your channel.</h1>
+      <p class="lede">Paste the channel link. The bot uses the Google key already on this computer. You sign in once with the account that owns the channel, and after that the upload is automatic.</p>
+      <div id="channel-card"></div>
+      <ol class="yt-steps">
+        <li class="card">
+          <h2>Paste your channel link</h2>
+          <p class="hint">Open your channel on YouTube, copy the address, and paste it here. It looks like youtube.com/@yourname.</p>
+          <label class="field">Channel link
+            <input id="channel_url" type="text" placeholder="https://www.youtube.com/@yourchannel">
+          </label>
+          <div class="actions">
+            <button class="olive" type="button" id="connect">Connect my channel</button>
+            <button class="ghost hidden" type="button" id="accept">Use the channel I just signed into</button>
+            <button class="textish" type="button" id="disconnect">Disconnect</button>
+          </div>
+        </li>
+        <li class="card">
+          <h2>Choose who can see it, then upload</h2>
+          <div class="picks" id="privacy-picks"></div>
+          <select id="privacy" class="hidden"></select>
+          <button class="primary" type="button" id="upload">Upload the latest video</button>
+        </li>
+      </ol>
+      <p class="banner bad hidden" id="youtube-error"></p>
+    </section>
+  </main>
+  <script src="/static/app.js?v=3"></script>
+</body>
+</html>
