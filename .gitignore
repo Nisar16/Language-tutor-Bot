@@ -5,3 +5,4 @@ __pycache__/
 *.pyc
 .venv/
 studio/secrets/
+/language bot.mp4
